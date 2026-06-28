@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Outer glowing tech design -->
+  <rect x="32" y="32" width="448" height="448" rx="120" fill="#000000"/>
+  <rect x="44" y="44" width="424" height="424" rx="108" fill="#161618" stroke="#F97316" stroke-width="12"/>
+  
+  <!-- Stylized Computer Chip pins / Tech accent circles -->
+  <circle cx="256" cy="72" r="14" fill="#F97316"/>
+  <circle cx="256" cy="440" r="14" fill="#F97316"/>
+  <circle cx="72" cy="256" r="14" fill="#F97316"/>
+  <circle cx="440" cy="256" r="14" fill="#F97316"/>
+
+  <!-- Centered solid Orange icon block -->
+  <rect x="128" y="128" width="256" height="256" rx="48" fill="#F97316"/>
+  <!-- The clean bold Letter T inside -->
+  <path d="M180 180 H332 V230 H281 V332 H231 V230 H180 Z" fill="#000000" />
+</svg>

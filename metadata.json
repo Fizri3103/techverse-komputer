@@ -1,0 +1,6 @@
+{
+  "name": "TechVerse Komputer",
+  "description": "Premium IT & Gaming Gear E-Commerce with a decoupled Google Sheets backend",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
